@@ -38,3 +38,5 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 `husky-living-idle`, `tabby-living-idle`, `rusblue-living-idle`,
 `dog-beach-raincoat`, `dog-camping-hoodie`, `dog-garden-royal`,
 `dog-blossom-set`, `dog-cafe-memtop`, `dog-terrace-scarf`.
+`dog-living-headband`, `dog-living-memtop`, `dog-living-set`도 함께 올렸습니다(포인트 상점 새 룩 3종).
+총 12편이 v24 1차 묶음입니다.
