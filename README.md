@@ -31,3 +31,10 @@ https://cdn.jsdelivr.net/gh/100alsrb-arch/paw-memory-media@main/videos/
 jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 직후에는
 `https://cdn.jsdelivr.net/gh/100alsrb-arch/paw-memory-media@<커밋해시>/videos/<파일>`로
 확인하거나 jsDelivr의 purge(https://www.jsdelivr.com/tools/purge)를 사용합니다.
+
+## v24 추가 (2026-12-16)
+
+새 1차 묶음 9편을 `videos/`에 추가했습니다(`.mp4`만, 640×640·5초·H.264·무음).
+`husky-living-idle`, `tabby-living-idle`, `rusblue-living-idle`,
+`dog-beach-raincoat`, `dog-camping-hoodie`, `dog-garden-royal`,
+`dog-blossom-set`, `dog-cafe-memtop`, `dog-terrace-scarf`.
