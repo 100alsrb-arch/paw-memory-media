@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>paw-memory-media playback check</title>
+<style>body{font:14px system-ui;background:#111;color:#eee;padding:16px}video{width:240px;height:240px;background:#222}</style>
+<h1>Playback check</h1>
+<pre id="out">running…</pre>
+<video id="v-mp4" muted playsinline autoplay loop src="videos/dog-living-idle.mp4"></video>
+<video id="v-m4a" muted playsinline autoplay loop src="videos/dog-living-idle.m4a"></video>
+<script>
+const ids = ["v-mp4","v-m4a"];
+const state = {};
+function snap(el){
+  return {readyState: el.readyState, videoWidth: el.videoWidth, videoHeight: el.videoHeight,
+          duration: +(el.duration||0).toFixed(2), paused: el.paused, currentTime: +el.currentTime.toFixed(2),
+          error: el.error ? {code: el.error.code, message: el.error.message} : null};
+}
+ids.forEach(id=>{
+  const el = document.getElementById(id);
+  state[id] = {};
+  ["loadedmetadata","loadeddata","canplay","playing","error","stalled","emptied"].forEach(ev=>{
+    el.addEventListener(ev, ()=>{ state[id][ev]=true; state[id].last=snap(el); });
+  });
+});
+setTimeout(()=>{ ids.forEach(id=>{ state[id].final = snap(document.getElementById(id)); }); document.getElementById("out").textContent = JSON.stringify(state,null,1); }, 4500);
+</script>
