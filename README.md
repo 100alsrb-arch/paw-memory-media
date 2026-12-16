@@ -81,3 +81,14 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 체크 목도리(빨강·흰색 깅엄 니트)와 크림 니트 맨투맨을 입혀 첫 프레임을 만들고 5초 영상을 생성했습니다.
 치즈 태비 놀기 2편(`tabby-living-scarf-play`, `tabby-living-sweatshirt-play`)은 생성 영상 0.12초 지점의
 장면 전환이 있어 앞 3프레임을 잘라내 4.875초(117프레임)로 인코딩했습니다. 첫 프레임 페이드/반투명 없음.
+
+## v27 추가 (2026-12-16) — 거실 의상별 쉬기 + 벚꽃공원 말티즈 목도리 쉬기
+
+`videos/`에 5편을 추가했습니다(640×640·H.264·무음·faststart).
+
+- `dog-living-scarf-rest`, `dog-living-sweatshirt-rest` — 거실에서 목도리/맨투맨 말티즈가 엎드려 쉬기
+- `tabby-living-scarf-rest`, `tabby-living-sweatshirt-rest` — 거실에서 목도리/맨투맨 치즈 태비가 몸을 말고 쉬기
+- `dog-cherry-scarf-rest` — 벚꽃공원 벚꽃길에서 목도리 말티즈가 엎드려 쉬기(넓은 16:9 원본을 가운데 정사각 크롭)
+
+`dog-living-sweatshirt-rest`, `tabby-living-sweatshirt-rest` 2편은 원본 앞부분에 피사체가 프레임 아래로 잘린 구간이 있어 앞 48프레임을 트림해 3.0초(72프레임)로 올렸습니다.
+나머지 3편은 5.0초(120프레임)입니다.
