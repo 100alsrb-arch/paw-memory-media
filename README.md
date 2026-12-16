@@ -40,3 +40,18 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 `dog-blossom-set`, `dog-cafe-memtop`, `dog-terrace-scarf`.
 `dog-living-headband`, `dog-living-memtop`, `dog-living-set`도 함께 올렸습니다(포인트 상점 새 룩 3종).
 총 12편이 v24 1차 묶음입니다.
+
+## v25 추가 (2026-12-16) — 말티즈 낮·밤 산책 / 욕실 목욕 + 치즈 태비 1차 배치 6편
+
+`videos/`에 9편을 추가했습니다(`.mp4`, 640×640·5초·H.264·무음).
+
+- 말티즈: `dog-walk-day`, `dog-walk-night`, `dog-bath-bathroom`
+- 치즈 태비: `tabby-living-eat`, `tabby-living-play`, `tabby-living-rest`,
+  `tabby-bath-bathroom`, `tabby-walk-day`, `tabby-walk-night`
+
+제작 메모: 앱 스프라이트(`custom_dog_*.png`, `cat-*.png`)를 실사 배경에 합성하거나
+같은 개·고양이로 장면을 편집해 첫 프레임을 만들고, 그 프레임에서 5초 영상을 생성한 뒤
+중앙 정사각 640×640 크롭·무음 인코딩했습니다. 첫 프레임 페이드인·반투명 프레임 없음(트림 불필요).
+
+미완료: `tabby-living-raincoat`, `tabby-living-hoodie` — 생성 크레딧 소진으로 다음 차수에서 추가.
+첫 프레임은 `work/paw-v25/raw/f-tabby-raincoat.png`, `f-tabby-hoodie.png`에 준비되어 있습니다.
