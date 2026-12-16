@@ -55,3 +55,17 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 
 미완료: `tabby-living-raincoat`, `tabby-living-hoodie` — 생성 크레딧 소진으로 다음 차수에서 추가.
 첫 프레임은 `work/paw-v25/raw/f-tabby-raincoat.png`, `f-tabby-hoodie.png`에 준비되어 있습니다.
+
+## v26 추가 (2026-12-16) — 정예 구성 7편 (말티즈·치즈 태비 × 거실·벚꽃공원 × 민낯·체크 목도리·포근 맨투맨)
+
+`videos/`에 7편을 추가했습니다(`.mp4`, 640×640·5초·24fps·H.264·무음·faststart).
+
+- 말티즈 벚꽃공원: `dog-cherry-scarf`, `dog-cherry-sweatshirt` (기존 `dog-blossom-idle` = 민낯)
+- 치즈 태비 거실: `tabby-living-scarf`, `tabby-living-sweatshirt` (기존 `tabby-living-idle` = 민낯)
+- 치즈 태비 벚꽃공원: `tabby-cherry-none`, `tabby-cherry-scarf`, `tabby-cherry-sweatshirt`
+
+제작 메모: 기존 벚꽃공원·거실 클립 첫 프레임(또는 앱 스프라이트 합성 프레임)을 기본으로,
+같은 개·고양이·배경을 유지한 채 체크 목도리(빨강·흰색 깅엄 니트)와 크림 니트 맨투맨을 입혀
+첫 프레임을 만들고(치즈 태비 벚꽃 민낯은 `cat-sit.png`를 `bg-blossom.jpg`에 합성),
+그 프레임에서 5초 영상을 생성한 뒤 중앙 정사각 640×640 크롭·무음 인코딩했습니다.
+첫 프레임 페이드/반투명 없음.
