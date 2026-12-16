@@ -69,3 +69,15 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 첫 프레임을 만들고(치즈 태비 벚꽃 민낯은 `cat-sit.png`를 `bg-blossom.jpg`에 합성),
 그 프레임에서 5초 영상을 생성한 뒤 중앙 정사각 640×640 크롭·무음 인코딩했습니다.
 첫 프레임 페이드/반투명 없음.
+
+## v26 추가 2 (2026-12-16) — 체크 목도리·포근 맨투맨 거실 사료먹기·놀기 8편
+
+`videos/`에 8편을 추가했습니다(`.mp4`, 640×640·5초·24fps·H.264·무음·faststart).
+
+- 말티즈 거실: `dog-living-scarf-eat`, `dog-living-scarf-play`, `dog-living-sweatshirt-eat`, `dog-living-sweatshirt-play`
+- 치즈 태비 거실: `tabby-living-scarf-eat`, `tabby-living-scarf-play`, `tabby-living-sweatshirt-eat`, `tabby-living-sweatshirt-play`
+
+제작 메모: 기존 거실 사료먹기·놀기 클립 프레임(말티즈는 `base-eat`/`base-play`)에 같은 개·고양이·방을 유지한 채
+체크 목도리(빨강·흰색 깅엄 니트)와 크림 니트 맨투맨을 입혀 첫 프레임을 만들고 5초 영상을 생성했습니다.
+치즈 태비 놀기 2편(`tabby-living-scarf-play`, `tabby-living-sweatshirt-play`)은 생성 영상 0.12초 지점의
+장면 전환이 있어 앞 3프레임을 잘라내 4.875초(117프레임)로 인코딩했습니다. 첫 프레임 페이드/반투명 없음.
