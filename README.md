@@ -92,3 +92,17 @@ jsDelivr는 `@main` 브랜치를 따라가지만 캐시가 남으므로, 교체 
 
 `dog-living-sweatshirt-rest`, `tabby-living-sweatshirt-rest` 2편은 원본 앞부분에 피사체가 프레임 아래로 잘린 구간이 있어 앞 48프레임을 트림해 3.0초(72프레임)로 올렸습니다.
 나머지 3편은 5.0초(120프레임)입니다.
+
+## v34 추가 (2026-12-20) — 루돌프 머리띠(rudolph) 풀영상 40편
+
+`videos/`에 40편을 추가했습니다(`-rudolph` 이름, 640×640·24fps·120f·5.0s·H.264 Main·무음·faststart).
+
+- 말티즈(20): 거실 9(`dog-living-rudolph` + eat/play/rest/pet/eat-premium/play-premium/rest-premium/poop),
+  산책 2(`dog-walk-day-rudolph`, `dog-walk-night-rudolph`), 벚꽃공원 9(`dog-cherry-rudolph` + 8행동)
+- 치즈 태비(20): 거실 9(`tabby-living-rudolph` + 8행동), 산책 2(`tabby-walk-day-rudolph`, `tabby-walk-night-rudolph`),
+  벚꽃공원 9(`tabby-cherry-rudolph` + 8행동)
+
+제작 메모: v33 노란 우비 스펙의 base(민낯 동물+소품)에서 옷만 루돌프 머리띠(갈색 뿔·금방울 2·빨간 리본·호랑가시잎)로 바꿔
+첫 프레임을 `images --edit`로 만들고 5초 영상을 생성한 뒤 16:9→중앙 정사각 640×640 크롭·무음 인코딩했습니다.
+`dog-living-rudolph-eat`(x=337), `dog-living-rudolph-poop`(x=305), `dog-cherry-rudolph-rest-premium`(x=255)만
+소품 위치에 맞춰 크롭 x를 조정했습니다. 첫 프레임 페이드 없음.
